@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=crlf
+*.md text eol=crlf
+*.bat text eol=crlf
+*.ini text eol=crlf
+*.txt text eol=crlf
+
+# Keep binary and media files from being converted or classified as text.
+*.mp4 binary
+*.xlsx binary
+*.xls binary
+*.db binary
